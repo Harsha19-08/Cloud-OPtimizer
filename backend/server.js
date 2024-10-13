@@ -95,4 +95,4 @@ server.listen(PORT, () => {
   console.log(`🔗 API Health: http://localhost:${PORT}/api/health`);
 });
 
-module.exports = { app, io }; 
+module.exports = { app, io }; // Backend update 6 
