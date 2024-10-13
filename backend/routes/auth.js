@@ -181,4 +181,4 @@ router.get('/verify', authenticateToken, (req, res) => {
   });
 });
 
-module.exports = router; 
+module.exports = router; // Fix update 3 
