@@ -1,9 +1,9 @@
 @echo off
 setlocal enabledelayedexpansion
 
-REM Set the base date (yesterday)
-set "base_date=2024-10-13"
-set "start_hour=9"
+REM Set the base date (01-08-2025)
+set "base_date=2025-08-01"
+set "start_hour=18"
 set "start_minute=0"
 
 REM Create commit categories and messages
@@ -155,7 +155,7 @@ set "docs_messages[18]=docs: create troubleshooting FAQ"
 set "docs_messages[19]=docs: add performance optimization guide"
 
 echo Starting commit generation for Cloud Optimizer Dashboard...
-echo This will create 200 commits with dates from yesterday
+echo This will create 200 commits with dates from 01-08-2025 starting at 6pm
 echo.
 
 REM Initialize git if not already done

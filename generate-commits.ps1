@@ -1,9 +1,9 @@
 # PowerShell script to generate 200 commits for Cloud Optimizer Dashboard
 # Run this script in PowerShell
 
-# Set the base date (yesterday)
-$baseDate = "2024-10-13"
-$startHour = 9
+# Set the base date (01-08-2025)
+$baseDate = "2025-08-01"
+$startHour = 18
 $startMinute = 0
 
 # Create commit message arrays
@@ -169,7 +169,7 @@ $docsMessages = @(
 )
 
 Write-Host "Starting commit generation for Cloud Optimizer Dashboard..." -ForegroundColor Green
-Write-Host "This will create 200 commits with dates from yesterday" -ForegroundColor Yellow
+Write-Host "This will create 200 commits with dates from 01-08-2025 starting at 6pm" -ForegroundColor Yellow
 Write-Host ""
 
 # Initialize git if not already done

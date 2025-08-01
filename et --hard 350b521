@@ -1,0 +1,136 @@
+[33m486cfc6[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m fix: resolve styling conflicts
+[33m35e3e58[m style: add gradient backgrounds
+[33mc0843cc[m feat: add metrics visualization
+[33m4999c7c[m feat: create application model
+[33m4e44285[m docs: create architecture diagram
+[33mb80027d[m refactor: optimize state management
+[33m1e64b4a[m fix: resolve WebSocket connection
+[33m4bcd32e[m style: enhance form styling
+[33m328ae6f[m feat: add navigation sidebar
+[33mc9d884e[m feat: implement JWT token generation
+[33m269344e[m docs: update environment variables
+[33m38f4f8d[m refactor: improve code organization
+[33m0bfbce6[m fix: resolve API endpoint conflicts
+[33m19e9354[m style: add smooth transitions
+[33mf18e8a6[m feat: setup React application structure
+[33m8410a33[m feat: create optimization suggestions
+[33m914fb6e[m docs: create troubleshooting FAQ
+[33m74d2d58[m refactor: improve maintainability
+[33mf68ae97[m fix: resolve build errors
+[33m9bfebb9[m style: enhance dropdown styling
+[33m6380c25[m feat: add real-time updates
+[33m0de00f6[m feat: implement optimization algorithms
+[33m63ff688[m docs: update security guidelines
+[33m41df1f1[m refactor: improve code readability
+[33mf4a5302[m fix: resolve memory leaks
+[33m15bad49[m style: add focus states
+[33mb2fbddb[m feat: add user profile display
+[33mf5b9ada[m feat: create user profile endpoint
+[33mce7f4c6[m docs: create user manual
+[33mbda68f6[m refactor: separate business logic
+[33m4075c3c[m fix: resolve CORS issues
+[33m1148e32[m style: enhance typography
+[33mf2b3777[m feat: create login page component
+[33mce6d7dd[m feat: implement user registration endpoint
+[33mfe7bce3[m docs: update README with setup instructions
+[33m711069b[m refactor: extract hooks
+[33mb8f6a01[m fix: resolve deployment problems
+[33mfdd438c[m style: add scrollbar styling
+[33maaf80f6[m feat: add optimization suggestions
+[33md35c050[m feat: create performance monitoring
+[33meda2981[m docs: create API examples
+[33mdf4de45[m refactor: extract constants
+[33m95d3efb[m fix: resolve performance issues
+[33m1446b47[m style: enhance table design
+[33mcdbd414[m feat: add application cards
+[33m2d7c009[m feat: implement session management
+[33m9d1e212[m docs: update changelog
+[33mf10bcf6[m refactor: improve error handling
+[33m29e1a01[m fix: resolve state management issues
+[33m863ea41[m style: add loading animations
+[33m47cd117[m feat: add user registration form
+[33m77e6b7e[m feat: create user model schema
+[33mecdb427[m docs: create component documentation
+[33mc84d18a[m refactor: separate API services
+[33mcc3f61d[m fix: resolve authentication token issue
+[33m8eeb2e2[m style: enhance notification styling
+[33m6660d61[m feat: add notification system
+[33m68cb0b6[m feat: implement WebSocket connection
+[33mc33c7c0[m docs: update license information
+[33m11e20d4[m refactor: optimize bundle size
+[33mb50f758[m fix: resolve styling conflicts
+[33m410bbf8[m style: add gradient backgrounds
+[33m1bc3fb8[m feat: add metrics visualization
+[33mdc3b255[m feat: create application model
+[33m0173e62[m docs: create architecture diagram
+[33mb2f34cb[m refactor: optimize state management
+[33m8d25868[m fix: resolve WebSocket connection
+[33m5b78968[m style: enhance form styling
+[33m63da0fc[m feat: add navigation sidebar
+[33mc7b5683[m feat: implement JWT token generation
+[33m0280b4b[m docs: update environment variables
+[33mdd94436[m refactor: improve code organization
+[33m7c1e48b[m fix: resolve API endpoint conflicts
+[33m0881e77[m style: add smooth transitions
+[33mb9933d1[m feat: setup React application structure
+[33m346d58c[m feat: create optimization suggestions
+[33m10d6d5f[m docs: create troubleshooting FAQ
+[33m2144220[m refactor: improve maintainability
+[33m5bd4e29[m fix: resolve build errors
+[33m02ef386[m style: enhance dropdown styling
+[33m96a557f[m feat: add real-time updates
+[33m82dfffd[m feat: implement optimization algorithms
+[33mdca7d2a[m docs: update security guidelines
+[33m6c6ffba[m refactor: improve code readability
+[33m67640e8[m fix: resolve memory leaks
+[33mfead6aa[m style: add focus states
+[33madc8b5f[m feat: add user profile display
+[33mfc2ad7b[m feat: create user profile endpoint
+[33m1a51185[m docs: create user manual
+[33m2b20c32[m refactor: separate business logic
+[33m894f73d[m fix: resolve CORS issues
+[33m6a5378b[m style: enhance typography
+[33me3ec0ac[m feat: create login page component
+[33m938ba01[m feat: implement user registration endpoint
+[33m5f85085[m docs: update README with setup instructions
+[33m0829129[m refactor: extract hooks
+[33mc667faf[m fix: resolve deployment problems
+[33m7c5d221[m style: add scrollbar styling
+[33m110c4c6[m feat: add optimization suggestions
+[33m1daa36f[m feat: create performance monitoring
+[33md382fae[m docs: create API examples
+[33m8bc527f[m refactor: extract constants
+[33mc4203e3[m fix: resolve performance issues
+[33m658198c[m style: enhance table design
+[33m3b738e3[m feat: add application cards
+[33m59ec6e3[m feat: implement session management
+[33me4b55a4[m docs: update changelog
+[33m9c7f4a7[m refactor: improve error handling
+[33mcd4b8de[m fix: resolve state management issues
+[33mc8bffd5[m style: add loading animations
+[33m1c10d96[m feat: add user registration form
+[33md2de983[m feat: create user model schema
+[33m7edf389[m docs: create component documentation
+[33mc8b9b16[m refactor: separate API services
+[33m083f75f[m fix: resolve authentication token issue
+[33m10d5b8a[m style: enhance notification styling
+[33m4723318[m feat: add notification system
+[33mbb9387c[m feat: implement WebSocket connection
+[33m874142d[m docs: update license information
+[33m3765772[m refactor: optimize bundle size
+[33m805873e[m fix: resolve styling conflicts
+[33m9d05afe[m style: add gradient backgrounds
+[33m893b4ef[m feat: add metrics visualization
+[33m90ef6d7[m feat: create application model
+[33mb6f8bed[m docs: create architecture diagram
+[33m91f44d9[m refactor: optimize state management
+[33m421ea77[m fix: resolve WebSocket connection
+[33m66a5569[m style: enhance form styling
+[33mc34b25b[m feat: add navigation sidebar
+[33me8b3077[m feat: implement JWT token generation
+[33mf4bee18[m docs: update environment variables
+[33meb73d6a[m refactor: improve code organization
+[33mc1d5bd4[m fix: resolve API endpoint conflicts
+[33m2b76846[m style: add smooth transitions
+[33mf2c5ae7[m feat: setup React application structure
+[33m350b521[m Initial commit: Cloud Optimizer Dashboard setup
